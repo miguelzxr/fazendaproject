@@ -1,0 +1,10 @@
+print("começo")
+print("começo")
+print("começo")
+print("começo")
+print("começo")
+print("começo")
+print("começo")
+print("começo")
+if opc ==1 :
+    nome = input("maria maria")
